@@ -39,15 +39,20 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
-<img width="1430" height="1086" alt="image" src="https://github.com/user-attachments/assets/2af8622c-6820-4870-ba87-b945d5dbab66" />
+<img width="1280" height="593" alt="image" src="https://github.com/user-attachments/assets/827d28b4-78c9-43b5-bca5-9d68bdd306d9" />
+
 
 
 # CALCULATION 
-<img width="1600" height="1525" alt="image" src="https://github.com/user-attachments/assets/e4715331-a181-4c74-858c-93aee80b2cb4" />
+<img width="1506" height="1600" alt="image" src="https://github.com/user-attachments/assets/9005845c-009f-402d-957d-04ab72a6576c" />
+
 
 
 # MODEL GRAPH 
-<img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/3c1e04bf-29f9-446d-8457-d44897f16d52" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/56ba4954-5554-4df3-8b16-f31ee4ea93e4" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/77f5b875-4419-41be-9a40-27cc3d02935a" />
+
 
 # RESULT
-<img width="1599" height="618" alt="image" src="https://github.com/user-attachments/assets/9eac7c7f-3bb1-436b-b901-f9802ef681fa" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/37e07eac-84c4-4e40-b7ab-4ab12ff84b86" />
+
